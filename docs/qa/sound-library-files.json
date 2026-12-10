@@ -1,0 +1,268 @@
+{
+  "version": "1.0.2",
+  "date": "2026-10-07",
+  "fileCount": 37,
+  "totalBytes": 78701807,
+  "byteIdenticalCopies": true,
+  "files": [
+    {
+      "source": "Sounds/Sounds/gentle-rain.mp3",
+      "displayName": "Gentle Rain",
+      "resource": "app/src/main/res/raw/sound_gentle_rain.mp3",
+      "bytes": 1809408,
+      "sha256": "fe00ae2c459a2ccd5080e57f7c070b6cefffac23aa82ad611e1cd0381af4a66c"
+    },
+    {
+      "source": "Sounds/Sounds/normal rain.mp3",
+      "displayName": "Normal Rain",
+      "resource": "app/src/main/res/raw/sound_normal_rain.mp3",
+      "bytes": 5760768,
+      "sha256": "dc14d9b3c74025bbe9bbb47f5d02ad7a9ca48faa21495edf73e914eb9ba88cbe"
+    },
+    {
+      "source": "Sounds/Sounds/medium  rain.mp3",
+      "displayName": "Medium Rain",
+      "resource": "app/src/main/res/raw/sound_medium_rain.mp3",
+      "bytes": 3478256,
+      "sha256": "c99f2dc38f52c5d57d14940af2b3cca80196f682bf6390fe7b46036a07ef47a5"
+    },
+    {
+      "source": "Sounds/Sounds/heavy rain.mp3",
+      "displayName": "Heavy Rain",
+      "resource": "app/src/main/res/raw/sound_heavy_rain.mp3",
+      "bytes": 1920768,
+      "sha256": "d2e3b321bdca7fbcd3947d1f73d8fba48fefebfecc81f077415540c4d82bc966"
+    },
+    {
+      "source": "Sounds/Sounds/heavy rain 2.mp3",
+      "displayName": "Intense Rain",
+      "resource": "app/src/main/res/raw/sound_intense_rain.mp3",
+      "bytes": 2236416,
+      "sha256": "af609f9fcc0484fae264b71d899c89784ef15b42234478d6b34c39fa548ed3d1"
+    },
+    {
+      "source": "Sounds/Sounds/rain under umbrella.mp3",
+      "displayName": "Rain Under Umbrella",
+      "resource": "app/src/main/res/raw/sound_rain_under_umbrella.mp3",
+      "bytes": 453903,
+      "sha256": "48a1687910435e840067a181611e3d7a5a8a12e7d9b3abefb18270061a0ff163"
+    },
+    {
+      "source": "Sounds/Sounds/distant-thunder.mp3",
+      "displayName": "Distant Thunder",
+      "resource": "app/src/main/res/raw/sound_distant_thunder.mp3",
+      "bytes": 1302360,
+      "sha256": "72c8cd7ed9eacf23a5a8fd940f678a8972a097893733ed8bd5d947012eca22dd"
+    },
+    {
+      "source": "Sounds/Sounds/thunder-sound.mp3",
+      "displayName": "Thunder",
+      "resource": "app/src/main/res/raw/sound_thunder.mp3",
+      "bytes": 1920768,
+      "sha256": "2cdc2246c2740da40cb6a5c8984f79fdc4c9ca7dd310766af75ddf9592d03033"
+    },
+    {
+      "source": "Sounds/Sounds/thunder-and-rain.mp3",
+      "displayName": "Thunder & Rain",
+      "resource": "app/src/main/res/raw/sound_thunder_and_rain.mp3",
+      "bytes": 193933,
+      "sha256": "efe90e07bb5d636be94296ec103dec69b0ba646ea453dcb1e980d2b7c9b5e034"
+    },
+    {
+      "source": "Sounds/Sounds/rain-and-thunder-nature-sounds.mp3",
+      "displayName": "Rainstorm",
+      "resource": "app/src/main/res/raw/sound_rainstorm.mp3",
+      "bytes": 1881652,
+      "sha256": "51a0cf4c54b856eaccc74d9380a42ff59933120eebffbf6b2db8b5963c2a117e"
+    },
+    {
+      "source": "Sounds/Sounds/harsh-wind.mp3",
+      "displayName": "Strong Wind",
+      "resource": "app/src/main/res/raw/sound_strong_wind.mp3",
+      "bytes": 428544,
+      "sha256": "ce5dd05f940270ec35068efc8ca65a3990d1db6ad8a0367b91af077d55ae9c73"
+    },
+    {
+      "source": "Sounds/Sounds/wind-Blowing.mp3",
+      "displayName": "Blowing Wind",
+      "resource": "app/src/main/res/raw/sound_blowing_wind.mp3",
+      "bytes": 1367808,
+      "sha256": "d2dca53a3c3d9b4d427418dc82b30e631cff6c9a7face5758565aaadf863437b"
+    },
+    {
+      "source": "Sounds/Sounds/calm-nature-sounds.mp3",
+      "displayName": "Calm Nature",
+      "resource": "app/src/main/res/raw/sound_calm_nature.mp3",
+      "bytes": 786432,
+      "sha256": "61c53dee1768e8e581ad38f176345d2a42773c5898ce52f9ccd15d5503b1a6a4"
+    },
+    {
+      "source": "Sounds/Sounds/Night Forest.mp3",
+      "displayName": "Night Forest",
+      "resource": "app/src/main/res/raw/sound_night_forest.mp3",
+      "bytes": 3899559,
+      "sha256": "6e8a573926ec6f4748e14d9e636b622fea87169d85ef9a3f6440dca92bdd0cd2"
+    },
+    {
+      "source": "Sounds/Sounds/rain-in-forest-birds-nature-.mp3",
+      "displayName": "Rainy Forest",
+      "resource": "app/src/main/res/raw/sound_rainy_forest.mp3",
+      "bytes": 11528986,
+      "sha256": "bc78c2f44a7310ed2d4a1569af4afdc2c13ccfcb5729a0aa2b253355be889777"
+    },
+    {
+      "source": "Sounds/Sounds/birds-chirping.mp3",
+      "displayName": "Birds Chirping",
+      "resource": "app/src/main/res/raw/sound_birds_chirping.mp3",
+      "bytes": 383040,
+      "sha256": "4faa084afc66930fcff316028cf4d71b60dc8e4f992ef10255bf1afe5033a090"
+    },
+    {
+      "source": "Sounds/Sounds/cricket-sound.mp3",
+      "displayName": "Night Crickets",
+      "resource": "app/src/main/res/raw/sound_night_crickets.mp3",
+      "bytes": 307584,
+      "sha256": "a8013aa0fdb9e38015f1a11b3ad22ad9ccaf91c49a390e2e9cb3b522d2641c2d"
+    },
+    {
+      "source": "Sounds/Sounds/owl sound.mp3",
+      "displayName": "Owl",
+      "resource": "app/src/main/res/raw/sound_owl.mp3",
+      "bytes": 322664,
+      "sha256": "87e42be0efd6ea1d0cc9e26b5822c6d4a90533034f45eec36eb235301ea94d1b"
+    },
+    {
+      "source": "Sounds/Sounds/frog sound.mp3",
+      "displayName": "Frogs",
+      "resource": "app/src/main/res/raw/sound_frogs.mp3",
+      "bytes": 1914253,
+      "sha256": "cc2e28820409f586183076946dc10ac6b01069d437388a7ae6bbe333f4775edb"
+    },
+    {
+      "source": "Sounds/Sounds/bonefire.mp3",
+      "displayName": "Bonfire",
+      "resource": "app/src/main/res/raw/sound_bonfire.mp3",
+      "bytes": 722233,
+      "sha256": "19e99cda37df84053eba2d30521b681b3047a9c5b9717d8aef8f4b37613a17a9"
+    },
+    {
+      "source": "Sounds/Sounds/ocean-waves.mp3",
+      "displayName": "Ocean Waves",
+      "resource": "app/src/main/res/raw/sound_ocean_waves.mp3",
+      "bytes": 4226403,
+      "sha256": "a9214a707344d15af2734444f495ca0ab5be54adc57aa754530497a853e1a1ec"
+    },
+    {
+      "source": "Sounds/Sounds/river-flow.mp3",
+      "displayName": "River Flow",
+      "resource": "app/src/main/res/raw/sound_river_flow.mp3",
+      "bytes": 706351,
+      "sha256": "36434474301fc5550b985609dfc0e304223cea4e0abfe627e2d32d50dc84423a"
+    },
+    {
+      "source": "Sounds/Sounds/fast river flow.mp3",
+      "displayName": "Fast River",
+      "resource": "app/src/main/res/raw/sound_fast_river.mp3",
+      "bytes": 11520768,
+      "sha256": "ffebd1b9d471378f319bc799ff76bccc7193fab14863e899fe54d98d18087ada"
+    },
+    {
+      "source": "Sounds/Sounds/for mediatation.mp3",
+      "displayName": "Meditation Ambient",
+      "resource": "app/src/main/res/raw/sound_meditation_ambient.mp3",
+      "bytes": 589322,
+      "sha256": "ceaab2ea506b0e874438cfffd4f2b8ef026767beb281334f137a044c60ea24f7"
+    },
+    {
+      "source": "Sounds/Sounds/for mediatation2.mp3",
+      "displayName": "Deep Meditation",
+      "resource": "app/src/main/res/raw/sound_deep_meditation.mp3",
+      "bytes": 629446,
+      "sha256": "71f41483385f51f9f78b255334730bb9dbd1e59e66bb16d1682ff90f5ccfd89b"
+    },
+    {
+      "source": "Sounds/Sounds/for meditation 3.mp3",
+      "displayName": "Peaceful Meditation",
+      "resource": "app/src/main/res/raw/sound_peaceful_meditation.mp3",
+      "bytes": 1024835,
+      "sha256": "af9cc05009d0176ed06151efb7931f9bc2beea68d166f42ff7ff7654681c941f"
+    },
+    {
+      "source": "Sounds/Sounds/singing-bowl-hit.mp3",
+      "displayName": "Singing Bowl",
+      "resource": "app/src/main/res/raw/sound_singing_bowl.mp3",
+      "bytes": 296640,
+      "sha256": "a6ad7c847f2766edf3cd100ce8dbbc13af7bfd9cc98ad0e7856fde1b95366011"
+    },
+    {
+      "source": "Sounds/Sounds/bell.mp3",
+      "displayName": "Meditation Bell",
+      "resource": "app/src/main/res/raw/sound_meditation_bell.mp3",
+      "bytes": 761088,
+      "sha256": "72ad12719ecc9b1215b9937669cbe605208a77a3a692e60f4c0c8e583e9683f0"
+    },
+    {
+      "source": "Sounds/Sounds/piano.mp3",
+      "displayName": "Soft Piano",
+      "resource": "app/src/main/res/raw/sound_soft_piano.mp3",
+      "bytes": 1006445,
+      "sha256": "7a14168de319c10be3e7fb5e1cea33f868dd7a33e9362ea3f7c233d253befe72"
+    },
+    {
+      "source": "Sounds/Sounds/meditation piano.mp3",
+      "displayName": "Meditation Piano",
+      "resource": "app/src/main/res/raw/sound_meditation_piano.mp3",
+      "bytes": 769044,
+      "sha256": "b7dd7f5297a8d4dd9cb8c9dc04aeca4a502d87de9b5b0eff93c2ab01ad54e9aa"
+    },
+    {
+      "source": "Sounds/Sounds/coffee shop.mp3",
+      "displayName": "Coffee Shop",
+      "resource": "app/src/main/res/raw/sound_coffee_shop.mp3",
+      "bytes": 3612480,
+      "sha256": "30a72e69635fe39a8f381ff7fc9b7a5a62a3852890937f76f67b69bd0c83ffd6"
+    },
+    {
+      "source": "Sounds/Sounds/classroom.mp3",
+      "displayName": "Classroom",
+      "resource": "app/src/main/res/raw/sound_classroom.mp3",
+      "bytes": 1325760,
+      "sha256": "afcc0d59646455ea4c5f52fee51eb80a2bd791ab56e034c838d33d01ce189dc8"
+    },
+    {
+      "source": "Sounds/Sounds/classroom-2.mp3",
+      "displayName": "Quiet Classroom",
+      "resource": "app/src/main/res/raw/sound_quiet_classroom.mp3",
+      "bytes": 6417120,
+      "sha256": "9d3c24c4e493771d4944eda255525613b94e115d3fa301460c52bcc64bc2a73f"
+    },
+    {
+      "source": "Sounds/Sounds/keyboard type.mp3",
+      "displayName": "Keyboard Typing",
+      "resource": "app/src/main/res/raw/sound_keyboard_typing.mp3",
+      "bytes": 257462,
+      "sha256": "c4247454b0715816004956a3fc1674ec9f7b9c2c497170493ad5609c2662f515"
+    },
+    {
+      "source": "Sounds/Sounds/traffic-ambience.mp3",
+      "displayName": "City Ambience",
+      "resource": "app/src/main/res/raw/sound_city_ambience.mp3",
+      "bytes": 760320,
+      "sha256": "f4c1ef4e4af47bb20bb57309a59d1702fae6f8149bb178466d185bcb8da2f707"
+    },
+    {
+      "source": "Sounds/Sounds/countdown.mp3",
+      "displayName": "Countdown",
+      "resource": "app/src/main/res/raw/sound_countdown.mp3",
+      "bytes": 1920940,
+      "sha256": "b48094288eeb03adac62b1fc3c6f3bb258443ae378e7df40e67892ddeb460067"
+    },
+    {
+      "source": "Sounds/Sounds/ticking-clock-.mp3",
+      "displayName": "Ticking Clock",
+      "resource": "app/src/main/res/raw/sound_ticking_clock.mp3",
+      "bytes": 258048,
+      "sha256": "4342ca467c083b3f79916d7d606cbc958b64f680a0b02dd234a0cea31886982c"
+    }
+  ]
+}

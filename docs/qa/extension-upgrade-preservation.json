@@ -1,0 +1,126 @@
+{
+  "schemaBefore": 1,
+  "schemaAfter": 2,
+  "originalTables": {
+    "task_lists": {
+      "rows": 1,
+      "preserved": true,
+      "originalColumns": [
+        "id",
+        "name",
+        "color",
+        "position"
+      ],
+      "rowsSha256": "1e236b201054ca8691fd0a52e7b846df67f7e623b31660cf8912bea81db64a13"
+    },
+    "tasks": {
+      "rows": 250,
+      "preserved": true,
+      "originalColumns": [
+        "id",
+        "title",
+        "notes",
+        "listId",
+        "scheduledAt",
+        "completed",
+        "completedAt",
+        "createdAt",
+        "updatedAt",
+        "alarmEnabled",
+        "advanceMinutes",
+        "fullscreen",
+        "snoozeMinutes",
+        "toneUri",
+        "repeatDays",
+        "lastFiredAt"
+      ],
+      "rowsSha256": "5a25776ab42463125efeaa8e2eba8b73586c4681c6e07cca596cd5df9ba7f1ee"
+    },
+    "habits": {
+      "rows": 100,
+      "preserved": true,
+      "originalColumns": [
+        "id",
+        "name",
+        "question",
+        "type",
+        "colorArgb",
+        "unit",
+        "targetValue",
+        "targetType",
+        "frequencyType",
+        "frequencyCount",
+        "frequencyInterval",
+        "weekdays",
+        "reminderMinutes",
+        "reminderDays",
+        "notes",
+        "createdAt",
+        "startDate",
+        "archived"
+      ],
+      "rowsSha256": "6b9db80fdcab0152725775f88b19fe9e9bb6c2b1e1719c09d904db74120ad1f1"
+    },
+    "habit_entries": {
+      "rows": 36500,
+      "preserved": true,
+      "originalColumns": [
+        "id",
+        "habitId",
+        "localDate",
+        "booleanValue",
+        "numericValue",
+        "note",
+        "createdAt",
+        "updatedAt"
+      ],
+      "rowsSha256": "4c5312bbc9bdbe9e8911fb73d0350a9b303924642d47b247ff8c71bf6724720e"
+    },
+    "focus_sessions": {
+      "rows": 2000,
+      "preserved": true,
+      "originalColumns": [
+        "id",
+        "type",
+        "plannedDurationMillis",
+        "actualDurationMillis",
+        "startedAt",
+        "completedAt",
+        "status"
+      ],
+      "rowsSha256": "c745e403f86d11531db07d8df1aa679652d4ad0787a50c40cf4c487906ffab68"
+    },
+    "sound_mixes": {
+      "rows": 1,
+      "preserved": true,
+      "originalColumns": [
+        "id",
+        "name",
+        "createdAt",
+        "updatedAt"
+      ],
+      "rowsSha256": "ea128494f5fce5747a536501b9cea248c924cd116feb570f13a6f880df5744ce"
+    },
+    "sound_mix_tracks": {
+      "rows": 1,
+      "preserved": true,
+      "originalColumns": [
+        "id",
+        "mixId",
+        "soundId",
+        "volume"
+      ],
+      "rowsSha256": "dfa6235fda92e48b233480e3797ae4b7febf4c8fae918b38e47d95e9aac90168"
+    },
+    "favorite_sounds": {
+      "rows": 1,
+      "preserved": true,
+      "originalColumns": [
+        "soundId"
+      ],
+      "rowsSha256": "8528d1c639491870e2babbe1e9f462e3d9a13d63b67901bf9f348cda799fc554"
+    }
+  },
+  "foreignKeyCheck": "passed",
+  "totalOriginalRows": 38854
+}

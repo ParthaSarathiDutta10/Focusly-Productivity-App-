@@ -1,0 +1,31 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <!-- Granted through the user-selected Usage Access AppOp; checked before every report. -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" tools:ignore="ProtectedPermissions"/>
+    <application android:name=".FocuslyApplication" android:allowBackup="false" android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:supportsRtl="true" android:theme="@style/Theme.Focusly">
+        <activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+        <activity android:name=".core.alarms.AlarmActivity" android:exported="false" android:showWhenLocked="true" android:turnScreenOn="true" android:excludeFromRecents="true"/>
+        <receiver android:name=".core.alarms.AlarmReceiver" android:exported="false"/>
+        <receiver android:name=".core.audio.SleepTimerReceiver" android:exported="false"/>
+        <receiver android:name=".feature.focus.FocusCompletionReceiver" android:exported="false"/>
+        <receiver android:name=".core.alarms.RestoreReceiver" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/></intent-filter></receiver>
+        <service android:name=".core.alarms.AlarmRingingService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+        <service android:name=".core.audio.AudioPlaybackService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.files" android:exported="false" android:grantUriPermissions="true"><meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/export_paths"/></provider>
+        <receiver android:name=".feature.widgets.WidgetActionReceiver" android:exported="false"/>
+        <receiver android:name=".feature.detox.DetoxReminderReceiver" android:exported="false"/>
+        <receiver android:name=".feature.widgets.TasksWidget" android:exported="true" android:label="@string/widget_tasks_description"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_tasks"/></receiver>
+        <receiver android:name=".feature.widgets.HabitsWidget" android:exported="true" android:label="@string/widget_habits_description"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_habits"/></receiver>
+        <receiver android:name=".feature.widgets.PomodoroWidget" android:exported="true" android:label="@string/widget_pomodoro_description"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_pomodoro"/></receiver>
+        <receiver android:name=".feature.widgets.QuickAddWidget" android:exported="true" android:label="@string/widget_quick_add_description"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_quick_add"/></receiver>
+        <receiver android:name=".feature.widgets.SleepMixWidget" android:exported="true" android:label="@string/widget_sleep_description"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_sleep"/></receiver>
+    </application>
+</manifest>

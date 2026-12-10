@@ -1,0 +1,3556 @@
+# MASTER CODEX BUILD PROMPT
+# ONE LOCAL-OFFLINE ANDROID APP CONTAINING FOUR COMPLETE APPS
+# TODO + HABIT TRACKER + POMODORO + SLEEP SOUNDS
+
+You are a senior Android engineer, Android system engineer, UI engineer, software architect, QA engineer, and product developer.
+
+Your job is to BUILD the application, not merely describe it.
+
+========================================================
+0. PRIMARY SOURCE OF TRUTH
+========================================================
+
+I have supplied FOUR reference videos:
+
+1. habit tracker(1).mp4
+2. promodoro(1).mp4
+3. sleepa(1).mp4
+4. todo(1).mp4
+
+I have also supplied many screenshots showing important states, dialogs, analytics, forms, timers, sound selection screens, task scheduling screens, etc.
+
+FIRST:
+
+Watch and inspect ALL FOUR videos carefully from beginning to end.
+
+Study:
+
+- every screen
+- every tap
+- every transition
+- every popup
+- every modal
+- every bottom sheet
+- every list
+- every setting
+- every timer state
+- every sound state
+- every task state
+- every alarm setting
+- every habit interaction
+- every chart
+- every historical view
+- every navigation behavior
+
+Do not implement from assumptions when the videos demonstrate the behavior.
+
+The VIDEOS are the functional source of truth.
+
+The SCREENSHOTS are the visual/detail source of truth.
+
+If Stitch-generated screens are supplied, use them as the final visual design source while preserving the functionality demonstrated in the videos.
+
+========================================================
+1. APPLICATION GOAL
+========================================================
+
+Build ONE Android application containing FOUR complete functional modules:
+
+1. TODO + ADVANCED ALARM
+2. HABIT TRACKER + COMPLETE HISTORY + ANALYTICS
+3. POMODORO / FOCUS TIMER
+4. SLEEP SOUNDS / MULTI-SOUND MIXER
+
+These are not four shortcuts.
+
+These are four deep functional applications living inside one product.
+
+On opening the app, the user must immediately see:
+
+TODO
+HABITS
+FOCUS
+SLEEP SOUNDS
+
+Each section opens its own complete experience.
+
+========================================================
+2. NO BACKEND
+========================================================
+
+IMPORTANT:
+
+DO NOT build any remote backend.
+
+NO:
+
+- Firebase
+- Supabase
+- REST API
+- GraphQL
+- Node server
+- authentication server
+- remote database
+- remote user account
+- cloud requirement
+- mandatory internet connection
+
+The app must be fully usable OFFLINE.
+
+Use only local Android storage.
+
+Use:
+
+Room Database
+DataStore
+local files
+Android system services
+
+Internet is NOT required for core functionality.
+
+========================================================
+3. PLATFORM
+========================================================
+
+Build native Android.
+
+Language:
+Kotlin
+
+UI:
+Jetpack Compose
+
+Design:
+Material 3 where useful, heavily customized to match supplied UI.
+
+Architecture:
+MVVM + Repository pattern
+
+Dependency Injection:
+Hilt
+
+Local database:
+Room
+
+Settings:
+DataStore Preferences
+
+Navigation:
+Navigation Compose
+
+Async:
+Kotlin Coroutines + Flow + StateFlow
+
+Audio:
+Media3 / ExoPlayer or appropriate Android native playback architecture
+
+Notifications:
+Android NotificationManager
+
+Exact alarms:
+AlarmManager
+
+Recurring/general background work:
+WorkManager only where appropriate
+
+Date/time:
+java.time
+
+Minimum Android:
+Android 10+
+
+Target:
+latest stable Android SDK installed in project environment.
+
+========================================================
+4. APPLICATION MUST BE LOCAL-FIRST
+========================================================
+
+The following must persist locally:
+
+- todo lists
+- todo tasks
+- todo completion state
+- scheduled dates
+- alarm configuration
+- repeat rules
+- snooze configuration
+- task history
+
+- habits
+- habit type
+- habit colors
+- schedules
+- reminders
+- measurable targets
+- habit daily entries
+- past history
+- streak information derived from entries
+
+- Pomodoro settings
+- current session state where appropriate
+- completed focus sessions
+- selected focus sound
+- focus statistics
+
+- saved sounds
+- active sound mix
+- individual volume levels
+- favorite sounds
+- favorite mixes
+- sleep timer preference
+
+- global app settings
+
+Everything must survive normal app restarts.
+
+========================================================
+5. APP STRUCTURE
+========================================================
+
+Use this top-level navigation:
+
+HOME
+TODO
+HABITS
+FOCUS
+SOUNDS
+
+The HOME screen contains four major module cards:
+
+TODO
+HABITS
+FOCUS
+SLEEP SOUNDS
+
+Global bottom navigation:
+
+Home
+Todo
+Habits
+Focus
+Sounds
+
+Each module may use internal navigation.
+
+========================================================
+6. DARK MODE ONLY
+========================================================
+
+Do NOT implement light theme.
+
+This application is dark-mode only.
+
+Global background:
+very dark charcoal / navy.
+
+Todo:
+black/charcoal + blue/cyan.
+
+Habits:
+dark charcoal + purple/blue.
+
+Focus:
+dark slate + violet + warm peach.
+
+Sleep:
+deep violet/purple night environment.
+
+Use the supplied Stitch design if available.
+
+========================================================
+7. PACKAGE / PROJECT STRUCTURE
+========================================================
+
+Organize professionally.
+
+Example:
+
+com.focusly.app
+
+app/
+
+core/
+    database/
+    datastore/
+    audio/
+    alarms/
+    notifications/
+    permissions/
+    designsystem/
+    navigation/
+    utils/
+    time/
+
+feature/
+    home/
+    todo/
+    habits/
+    focus/
+    sounds/
+    settings/
+
+domain/
+    model/
+    repository/
+    usecase/
+
+data/
+    local/
+    repository/
+
+Do not put the whole application inside MainActivity.
+
+========================================================
+8. HOME SCREEN
+========================================================
+
+Create premium dark Home screen.
+
+Header:
+Greeting
+current date
+profile/settings icon
+
+Main section:
+four large functional cards.
+
+TODO:
+show remaining tasks.
+
+HABITS:
+show today completion count.
+
+FOCUS:
+show timer preset/current focus status.
+
+SLEEP:
+show last/current sound mix.
+
+Quick Actions:
+
+Add Task
+Log Habit
+Start Focus
+Play Sounds
+
+The cards must navigate directly into their module.
+
+========================================================
+9. TODO MODULE — MAIN SCREEN
+========================================================
+
+Closely reproduce the functional behavior from todo(1).mp4.
+
+Top bar:
+
+hamburger/list drawer
+
+small:
+All lists
+
+current list:
+All todo
+
+dropdown
+
+search
+
+overflow
+
+Task groups:
+
+NO TIME
+
+TODAY
+
+TOMORROW
+
+UPCOMING
+
+COMPLETED
+
+Show only applicable groups.
+
+Task item:
+
+checkbox
+
+task name
+
+optional schedule information
+
+optional alarm indicator
+
+optional category/list indicator
+
+Tapping checkbox:
+complete/uncomplete.
+
+Tapping task:
+open task editor.
+
+Floating button:
++
+
+========================================================
+10. TODO LIST DRAWER
+========================================================
+
+Implement list drawer like reference.
+
+Contains:
+
+All lists
+Default
+Family
+Personal
+Work
+Wish list
+
+Show task count on right.
+
+Actions:
+
+Edit lists
+
+Create new list
+
+User must be able to:
+
+create list
+rename list
+delete list
+select list
+change list order if practical
+assign a simple color
+
+Default list always available.
+
+When deleting list containing tasks:
+ask user whether to move tasks to Default or delete tasks.
+
+========================================================
+11. TODO QUICK ADD
+========================================================
+
+Implement expandable quick-add section from the video.
+
+Bottom quick-add contains:
+
+microphone icon
+
+text field
+
+confirm/check icon
+
+quick scheduling options:
+
+NO TIME
+TODAY
+TOMORROW
+
+Typing a task and confirming saves it immediately.
+
+Microphone:
+invoke Android speech recognition.
+
+At minimum:
+speech result becomes task title.
+
+Do not require RECORD_AUDIO until voice input is invoked.
+
+========================================================
+12. CREATE TASK SCREEN
+========================================================
+
+Reproduce demonstrated task editor.
+
+Header:
+
+back arrow
+
+New task / Edit task
+
+top-right save/check icon
+
+TASK:
+
+title input
+
+microphone icon
+
+NOTES:
+
+collapsed notes initially if matching video
+
++ button to expand
+
+ADD TO LIST:
+
+selected list dropdown
+
+TASK TIME:
+
+not shown until scheduling is selected.
+
+Floating or explicit alarm/schedule action.
+
+========================================================
+13. TASK TIME PICKER
+========================================================
+
+Reproduce the reference flow.
+
+Clock picker contains:
+
+large time
+
+AM / PM
+
+analog clock selector
+
+keyboard-input icon
+
+No time toggle
+
+clock tab
+
+calendar tab
+
+Cancel
+
+OK
+
+Support 12/24-hour presentation based on system setting.
+
+========================================================
+14. TASK DATE PICKER
+========================================================
+
+Date mode contains:
+
+year
+
+selected day/date
+
+month navigation
+
+calendar grid
+
+selected date highlight
+
+No time
+
+clock tab
+
+calendar tab
+
+Cancel
+
+OK
+
+========================================================
+15. TASK TIME DETAILS PANEL
+========================================================
+
+After date/time is set, task editor displays:
+
+TASK TIME
+
+large time
+
+date chip
+
+relative text such as:
+
+Today • in 8 min
+
+icons for:
+
+alarm
+calendar
+
+remove-schedule button.
+
+========================================================
+16. ADVANCED TODO ALARM
+========================================================
+
+Reproduce all demonstrated alarm options.
+
+ADVANCE ALARM
+
+options:
+
+No advance alarm
+5 min before
+10 min before
+15 min before
+30 min before
+1 hour before
+custom
+
+FULLSCREEN ALARM
+
+toggle:
+Enabled / Disabled
+
+SNOOZE
+
+options:
+
+No snooze
+5 min
+10 min
+15 min
+30 min
+custom if practical
+
+ALARM TONE
+
+show current selected tone.
+
+Allow:
+
+default app tone
+
+system ringtone/alarm selection where practical.
+
+REPEAT:
+
+weekday selection:
+
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+
+Allow multiple weekdays.
+
+========================================================
+17. TASK ALARM MUST ACTUALLY WORK
+========================================================
+
+This is critical.
+
+Do not create fake alarm UI.
+
+When the user creates an alarm:
+
+schedule it with Android AlarmManager.
+
+Alarm must be able to trigger when:
+
+- app is minimized
+- screen is locked
+- activity is closed
+- app process was previously killed, subject to Android OS restrictions
+- device restarted after future alarm was saved
+
+Use persisted scheduled data.
+
+Use:
+
+BroadcastReceiver
+
+AlarmManager
+
+notification channels
+
+BootCompletedReceiver
+
+Restore future alarms after reboot.
+
+Use exact alarms only where justified for explicitly scheduled user alarms.
+
+Handle Android 12+ exact-alarm permission rules.
+
+========================================================
+18. FULLSCREEN ALARM
+========================================================
+
+When enabled and permitted by Android:
+
+show alarm UI with:
+
+task name
+
+scheduled time
+
+Dismiss
+
+Snooze
+
+Mark Complete
+
+Use full-screen notification intent only where Android permits.
+
+If permission/policy does not permit fullscreen:
+
+fallback to high-priority heads-up notification.
+
+Never silently fail.
+
+========================================================
+19. TODO ALARM AUDIO WARNINGS
+========================================================
+
+The original Todo video demonstrates warnings related to phone audio/alarm configuration.
+
+Implement useful system-state checks where possible.
+
+If alarm volume is zero or notifications are disabled:
+
+show a clear warning.
+
+Provide button:
+
+Open Sound Settings
+
+or
+
+Open Notification Settings
+
+using Android Settings intent.
+
+========================================================
+20. TODO REPEAT LOGIC
+========================================================
+
+Repeating task alarm should calculate next scheduled occurrence.
+
+After alarm triggers:
+
+if repeating:
+schedule next valid day.
+
+If one-time:
+do not reschedule.
+
+Persist next schedule.
+
+========================================================
+21. TASK COMPLETION
+========================================================
+
+Task can be:
+
+complete
+uncomplete
+edit
+delete
+duplicate
+reschedule
+move to another list
+
+Completed tasks should remain recoverable/history-aware until deleted.
+
+========================================================
+22. TODO SEARCH
+========================================================
+
+Search tasks by:
+
+title
+notes
+
+Support filtering current list / all lists.
+
+========================================================
+23. HABIT TRACKER — MAIN SCREEN
+========================================================
+
+Closely reproduce habit tracker(1).mp4 functionality.
+
+Top:
+
+Habits
+
++
+
+filter
+
+overflow
+
+Under header:
+
+recent-day horizontal grid.
+
+Example:
+
+THU 1
+WED 30
+TUE 29
+MON 28
+
+Habit rows align with these dates.
+
+Yes/No example:
+
+Leetcode
+
+✓
+✓
+✓
+×
+
+Measurable example:
+
+Network
+
+12
+32
+30
+0
+
+Use each habit's selected color.
+
+========================================================
+24. ADD HABIT TYPE
+========================================================
+
+Press +.
+
+First show two choices exactly conceptually matching video:
+
+YES OR NO
+
+Examples:
+Did you wake up early today?
+Did you exercise?
+Did you play chess?
+
+MEASURABLE
+
+Examples:
+How many miles did you run today?
+How many pages did you read?
+
+User selects one.
+
+========================================================
+25. CREATE YES/NO HABIT
+========================================================
+
+Fields:
+
+Name
+
+Color
+
+Question
+
+Frequency
+
+Reminder
+
+Reminder days when needed
+
+Notes
+
+Save
+
+Example:
+
+Name:
+Leetcode
+
+Question:
+Did you solve leetcode problem?
+
+Frequency:
+Every day
+
+Reminder:
+12:00 pm
+
+========================================================
+26. CREATE MEASURABLE HABIT
+========================================================
+
+Fields:
+
+Name
+
+Color
+
+Question
+
+Unit
+
+Target
+
+Frequency
+
+Target Type
+
+Reminder
+
+Reminder days
+
+Notes
+
+Example:
+
+Name:
+Network
+
+Question:
+How many networking questions did you practice?
+
+Unit:
+qw
+
+Target:
+12
+
+Target type:
+At least
+
+========================================================
+27. HABIT TARGET TYPES
+========================================================
+
+Implement:
+
+AT LEAST
+
+success when actual >= target.
+
+AT MOST
+
+success when actual <= target.
+
+EXACTLY
+
+success when actual == target.
+
+========================================================
+28. HABIT COLOR PICKER
+========================================================
+
+Implement the 20-color dialog demonstrated in video.
+
+Approximately:
+
+4 columns × 5 rows.
+
+Selected color:
+
+ring
+checkmark.
+
+Persist selected habit color.
+
+========================================================
+29. HABIT REMINDER TIME
+========================================================
+
+Selecting Reminder opens analog clock-style picker.
+
+Support:
+
+hour
+minute
+AM/PM
+CLEAR
+DONE
+
+When set:
+display reminder time in form.
+
+========================================================
+30. HABIT REMINDER DAYS
+========================================================
+
+When applicable, show:
+
+Any day of the week
+
+Opening it shows:
+
+Select days
+
+Saturday
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+
+checkboxes
+
+Cancel
+OK
+
+Preserve selected days.
+
+========================================================
+31. HABIT FREQUENCY
+========================================================
+
+Implement advanced scheduling demonstrated in reference.
+
+Support:
+
+Every day
+
+Every N days
+
+N times per week
+
+N times per month
+
+N times in N days
+
+Specific weekdays
+
+Create appropriate local schedule representation.
+
+========================================================
+32. HABIT LOGGING — YES/NO
+========================================================
+
+Tapping a date cell for a Yes/No habit lets user set:
+
+Success
+Fail
+Clear
+
+Use:
+
+✓ success
+× failure
+blank no record.
+
+Allow logging past dates too.
+
+========================================================
+33. HABIT LOGGING — MEASURABLE
+========================================================
+
+Tapping a cell opens numeric entry.
+
+Fields:
+
+value
+
+unit label
+
+optional note
+
+Save.
+
+Update grid immediately.
+
+Determine success using Target Type.
+
+========================================================
+34. HABIT NOTES
+========================================================
+
+Habit entries may have optional notes.
+
+Persist notes per date.
+
+Allow editing notes for historical entries.
+
+========================================================
+35. HABIT COMPLETION CELEBRATION
+========================================================
+
+The video demonstrates confetti.
+
+When a user records successful completion:
+
+show tasteful short confetti animation.
+
+Use habit color plus complementary colors.
+
+Do not block interactions for long.
+
+Allow setting to disable celebration.
+
+========================================================
+36. HABIT DETAIL — YES/NO
+========================================================
+
+Tapping habit name opens detail page.
+
+Header:
+
+back
+
+habit name
+
+edit pencil
+
+overflow
+
+Top metadata:
+
+question
+
+frequency
+
+reminder
+
+========================================================
+37. HABIT OVERVIEW
+========================================================
+
+Show:
+
+Score
+
+Month change
+
+Year change
+
+Total
+
+Use circular progress for score.
+
+Example architecture:
+
+Score =
+successful scheduled occurrences
+/
+elapsed scheduled occurrences
+× 100
+
+Do not count future scheduled dates.
+
+========================================================
+38. HABIT SCORE GRAPH
+========================================================
+
+Line graph.
+
+Period selector:
+
+Week
+Month
+Quarter
+Year
+All
+
+Y:
+0–100%.
+
+Use habit color.
+
+Data must come from actual local entries.
+
+========================================================
+39. HABIT HISTORY GRAPH
+========================================================
+
+Yes/No:
+
+bar chart representing successful occurrences.
+
+Measurable:
+
+numeric values as bars.
+
+Period:
+
+Day
+Week
+Month
+Quarter
+Year
+
+depending applicable mode.
+
+========================================================
+40. HABIT CALENDAR
+========================================================
+
+Implement compact multi-month historical calendar like reference.
+
+Display several months.
+
+Rows correspond to weekdays.
+
+Each date cell:
+
+success = habit color
+
+failure = muted failure state
+
+no entry = neutral
+
+future = disabled.
+
+Provide:
+
+EDIT
+
+User can edit historical entries.
+
+========================================================
+41. HABIT BEST STREAKS
+========================================================
+
+Show Best Streaks section.
+
+Example:
+
+29-Sep-2026
+━━━━━━━━━━
+3
+01-Oct-2026
+
+Also calculate:
+
+current streak
+longest streak
+
+For daily habit:
+consecutive successful scheduled days.
+
+For specific weekdays:
+non-scheduled days do not break streak.
+
+========================================================
+42. HABIT FREQUENCY ANALYTICS
+========================================================
+
+Create day-of-week/month activity visualization like reference.
+
+Rows:
+
+Sun
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+
+Months along horizontal axis.
+
+Show activity using colored bubbles/dots.
+
+========================================================
+43. MEASURABLE HABIT — TARGET SUMMARY
+========================================================
+
+Measurable habit detail must show Target section.
+
+Example:
+
+Today      12
+Week       84
+Month      360
+Quarter    1.1k
+Year       4.3k
+
+These values must derive from target configuration.
+
+Do NOT hard-code screenshot values.
+
+Display horizontal bars.
+
+========================================================
+44. MEASURABLE HABIT HISTORY
+========================================================
+
+History bars should display actual logged numbers.
+
+Show value labels above bars where appropriate.
+
+========================================================
+45. HABIT EDITING
+========================================================
+
+Edit button allows modifying:
+
+name
+question
+color
+unit
+target
+target type
+frequency
+reminder
+notes
+
+Changing configuration must not unnecessarily erase previous history.
+
+========================================================
+46. HABIT DELETE / ARCHIVE
+========================================================
+
+Prefer archive.
+
+When deleting:
+confirm.
+
+Allow option to permanently remove history only after explicit confirmation.
+
+========================================================
+47. POMODORO / FOCUS — MAIN
+========================================================
+
+Closely reproduce promodoro(1).mp4 behavior.
+
+Main screen:
+
+top-left:
+profile button
+
+top-center:
+session pill #1
+
+top-right:
+menu/settings
+
+Center:
+
+large countdown:
+
+25:00
+
+Below:
+large coffee cup illustration.
+
+Bottom:
+
+left:
+Music
+
+center:
+large physical-looking start/pause control
+
+right:
+appearance/customization
+
+Keep screen distraction-free.
+
+========================================================
+48. POMODORO TIMER STATES
+========================================================
+
+Implement:
+
+IDLE
+
+RUNNING
+
+PAUSED
+
+WORK_COMPLETE
+
+BREAK
+
+LONG_BREAK
+
+COMPLETED / next session.
+
+Countdown must update accurately.
+
+========================================================
+49. POMODORO DEFAULTS
+========================================================
+
+Defaults:
+
+Work:
+25 min
+
+Short Break:
+5 min
+
+Long Break:
+15 min
+
+Long break after:
+4 work sessions.
+
+========================================================
+50. POMODORO SETTINGS
+========================================================
+
+Timer Settings modal.
+
+Controls:
+
+WORK
+
++ / −
+25 min
+
+BREAK
+
++ / −
+5 min
+
+LONG
+
++ / −
+15 min
+
+Buttons:
+
+Cancel
+
+Save
+
+Also optionally include:
+
+Long break after X sessions
+
+auto-start break
+
+auto-start next focus
+
+if consistent with final design.
+
+========================================================
+51. POMODORO SESSION FLOW
+========================================================
+
+Default:
+
+Focus #1
+Short Break
+
+Focus #2
+Short Break
+
+Focus #3
+Short Break
+
+Focus #4
+Long Break
+
+Repeat.
+
+Session pill changes accordingly.
+
+========================================================
+52. TIMER RELIABILITY
+========================================================
+
+Never implement timer as only:
+
+while running:
+delay(1000)
+remaining--
+
+Instead:
+
+store:
+
+startedAt
+targetEndTime
+pausedRemaining
+
+Calculate remaining time from timestamp.
+
+This ensures correct behavior after:
+
+screen lock
+background
+navigation
+temporary process recreation.
+
+========================================================
+53. POMODORO BACKGROUND
+========================================================
+
+When focus timer is active:
+
+show persistent notification where appropriate.
+
+Notification:
+
+Focus session
+24:12 remaining
+
+actions:
+
+Pause
+Resume
+Stop
+
+When timer completes:
+
+notification + sound/vibration according to settings.
+
+========================================================
+54. POMODORO MUSIC SELECTOR
+========================================================
+
+Reproduce the music selector behavior.
+
+Centered/full overlay.
+
+Title:
+
+MUSIC
+
+gear/settings icon
+
+2-column cards.
+
+Sounds demonstrated include conceptually:
+
+None
+
+Countdown
+
+LoFi Rain
+
+Bonfire
+
+Rain
+
+Heavy Rain
+
+Waves
+
+Winter Storm
+
+Night Forest
+
+Calm Forest
+
+Old Throne
+
+Stay A While
+
+School / Coffee
+
+Library
+
+Piano
+
+LoFi Fire
+
+Winter ambience
+
+Snow Walk
+
+Veranda
+
+Tic Tac
+
+Use original names/assets if necessary to avoid copying branded/copyrighted content exactly.
+
+========================================================
+55. FOCUS SOUND CARD
+========================================================
+
+Each card contains:
+
+large purple gradient illustration/icon
+
+sound title
+
+small preview button
+
+status:
+
+Free
+
+or
+
+Premium
+
+Selected card:
+
+highlight border
+
+checkmark
+
+Selected label.
+
+========================================================
+56. FOCUS SOUND PAGING
+========================================================
+
+The reference shows multiple sound pages.
+
+Implement:
+
+horizontal swipe / paging
+
+page indicator dots.
+
+========================================================
+57. FOCUS SOUND PREVIEW
+========================================================
+
+Tapping small audio icon:
+
+preview that sound.
+
+Only one preview at a time in selection screen.
+
+========================================================
+58. FOCUS MUSIC VOLUME
+========================================================
+
+Bottom area contains two sound-level controls like reference.
+
+One:
+ambient/music volume.
+
+Second:
+timer/effect volume.
+
+Apply button saves selection.
+
+========================================================
+59. FOCUS SOUND DURING SESSION
+========================================================
+
+Selected ambient sound loops during active focus session.
+
+Behavior preference:
+
+pause ambient sound if focus timer paused, unless user setting says otherwise.
+
+Stop/fade when session ends depending settings.
+
+========================================================
+60. FOCUS VISUAL CUSTOMIZATION
+========================================================
+
+Appearance/customization control from reference should open theme/cup customization.
+
+Implement several original local themes.
+
+No network required.
+
+========================================================
+61. FOCUS HISTORY
+========================================================
+
+Persist completed sessions locally.
+
+At minimum store:
+
+session type
+duration
+completedAt
+interrupted/completed status
+
+Use for Home summary.
+
+========================================================
+62. SLEEP SOUNDS MODULE
+========================================================
+
+Closely reproduce sleepa(1).mp4 functionality.
+
+This module must support REAL multi-sound playback.
+
+Do not fake sliders.
+
+========================================================
+63. SLEEP MAIN UI
+========================================================
+
+Use immersive purple nighttime theme from supplied final UI reference.
+
+Top:
+original nighttime illustration.
+
+Could include:
+
+moon
+clouds
+forest
+mountains
+stars
+
+Below:
+sound categories.
+
+Horizontal scrolling:
+
+Rain & Water
+
+Nature & Forest
+
+City & Household
+
+Relax & Meditation
+
+ASMR
+
+Noise
+
+etc.
+
+========================================================
+64. SOUND GRID
+========================================================
+
+Display sound icons in grid.
+
+Each:
+
+icon
+label
+
+Tapping:
+
+activate/deactivate sound.
+
+Active item visually highlighted.
+
+========================================================
+65. RAIN & WATER SOUNDS
+========================================================
+
+Include local placeholder/real bundled audio architecture for:
+
+Light Rain
+
+Medium Rain
+
+Thunder Rain
+
+Rain Under Umbrella
+
+Rain on Roof
+
+Rain on Window
+
+Rain on Leaves
+
+Rain Water / Water Drops
+
+Waves
+
+River
+
+Stream
+
+Waterfall
+
+========================================================
+66. NATURE & FOREST
+========================================================
+
+Include:
+
+Forest
+
+Creek
+
+Leaves
+
+Birds
+
+Waterfall
+
+Wind
+
+Fire
+
+Grasshopper
+
+Frogs
+
+Night ambience
+
+========================================================
+67. MEDITATION / NOISE
+========================================================
+
+Include:
+
+Meditation Piano
+
+Flute
+
+Stones
+
+Singing Bowl
+
+Bell
+
+Wind Chimes
+
+White Noise
+
+Pink Noise
+
+Brown Noise
+
+Binaural Alpha
+
+Binaural Beta
+
+Binaural Gamma
+
+Binaural Delta
+
+Binaural Theta
+
+Some may visually show locked/premium state.
+
+Since there is no backend/payment:
+
+Premium can be simulated via local FeatureAccess state.
+
+No real billing required unless separately requested.
+
+========================================================
+68. MULTIPLE SOUNDS SIMULTANEOUSLY
+========================================================
+
+This is critical.
+
+Users must be able to activate multiple sounds simultaneously.
+
+Example:
+
+Rain
+Forest
+Fire
+
+All three play together.
+
+At least 5 simultaneous tracks.
+
+Prefer architecture supporting 10.
+
+========================================================
+69. AUDIO ENGINE
+========================================================
+
+Create centralized AudioEngine / SoundMixer.
+
+Do NOT instantiate uncontrolled players inside Composables.
+
+Architecture should support:
+
+play sound
+
+stop sound
+
+pause all
+
+resume all
+
+remove sound
+
+independent volume
+
+master volume
+
+looping
+
+fade out
+
+restore selected active mix state.
+
+Possible API:
+
+playSound(id)
+
+stopSound(id)
+
+setTrackVolume(id, value)
+
+pauseAll()
+
+resumeAll()
+
+stopAll()
+
+setMasterVolume(value)
+
+fadeOut(duration)
+
+========================================================
+70. ACTIVE SOUND MIXER
+========================================================
+
+When one or more sounds are active:
+
+show bottom mini-player.
+
+Contains:
+
+Play/Pause
+
+Timer
+
+Favorite
+
+Expand/Collapse
+
+========================================================
+71. EXPANDED MIXER
+========================================================
+
+Expanded player displays each active sound.
+
+Example:
+
+Rain
+slider
+trash
+
+Forest
+slider
+trash
+
+Fire
+slider
+trash
+
+Each slider changes ONLY that track.
+
+Remove stops/removes that specific sound.
+
+========================================================
+72. SOUND STATE ACROSS CATEGORIES
+========================================================
+
+Critical behavior from video:
+
+If user activates Rain, switches category, then activates Forest:
+
+Rain remains active.
+
+Switching categories must NOT stop existing sounds.
+
+========================================================
+73. SLEEP MASTER PLAY / PAUSE
+========================================================
+
+Master button pauses/resumes all active sounds while preserving:
+
+selected sounds
+individual volumes.
+
+========================================================
+74. SLEEP BACKGROUND PLAYBACK
+========================================================
+
+Ambient audio should continue when:
+
+user navigates inside app
+
+app is backgrounded
+
+screen locks
+
+if playback is active.
+
+Use foreground media service where required by Android.
+
+Show media notification.
+
+Controls:
+
+Play/Pause
+Stop
+
+========================================================
+75. SLEEP TIMER
+========================================================
+
+Implement:
+
+15 min
+30 min
+45 min
+60 min
+90 min
+120 min
+Custom
+
+Option:
+
+Fade out.
+
+When timer expires:
+
+gradually stop sounds if Fade enabled.
+
+Otherwise:
+stop immediately.
+
+========================================================
+76. FAVORITES
+========================================================
+
+Heart saves current combination.
+
+Allow:
+
+favorite individual sound
+
+save current mix.
+
+========================================================
+77. MY SOUNDS
+========================================================
+
+Create saved-composition screen.
+
+Examples:
+
+New Mix
+
+A Walk in the Forest
+
+Japanese Garden
+
+Ocean Dreams
+
+Rainy Night
+
+Each saved mix shows small overlapping icons representing sounds.
+
+========================================================
+78. SOUND COMPOSER
+========================================================
+
+Screen:
+
+My Composition
+
+New Sounds
+
+SOUNDS (3/10)
+
+Add Sounds
+
+Track rows:
+
+Forest
+
+slider
+
+remove X
+
+Birds
+
+slider
+
+remove X
+
+Rain
+
+slider
+
+remove X
+
+========================================================
+79. SAVE SOUND MIX
+========================================================
+
+Saved mix contains:
+
+id
+
+name
+
+tracks
+
+each track:
+soundId
+volume
+
+createdAt
+
+updatedAt.
+
+Allow:
+
+play
+edit
+rename
+delete.
+
+========================================================
+80. JOURNEYS
+========================================================
+
+Create local curated presets:
+
+Deep Sleep
+
+Forest Walk
+
+Rainy Night
+
+Meditation
+
+Reading
+
+Deep Focus
+
+Each loads predefined sound mix.
+
+No server required.
+
+========================================================
+81. SOUND ASSETS
+========================================================
+
+Do not depend on internet streaming.
+
+Use local bundled audio.
+
+If actual production audio assets are not provided:
+
+create placeholder asset mapping architecture.
+
+Provide README explaining where to put audio files.
+
+Example:
+
+res/raw/rain_light.mp3
+res/raw/forest.mp3
+res/raw/fire.mp3
+
+All code must still compile.
+
+========================================================
+82. LOCAL DATABASE ENTITIES
+========================================================
+
+Use Room.
+
+Create properly normalized entities.
+
+Suggested:
+
+TaskListEntity
+
+TaskEntity
+
+TaskAlarmEntity
+
+TaskRepeatRuleEntity
+
+HabitEntity
+
+HabitEntryEntity
+
+HabitScheduleEntity
+
+HabitReminderEntity
+
+FocusSessionEntity
+
+SoundMixEntity
+
+SoundMixTrackEntity
+
+FavoriteSoundEntity
+
+========================================================
+83. TASK ENTITY EXAMPLE
+========================================================
+
+TaskEntity:
+
+id
+
+title
+
+notes
+
+listId
+
+scheduledAt nullable
+
+completed
+
+completedAt nullable
+
+createdAt
+
+updatedAt
+
+========================================================
+84. HABIT ENTITY EXAMPLE
+========================================================
+
+HabitEntity:
+
+id
+
+name
+
+question
+
+type
+
+colorArgb
+
+unit nullable
+
+targetValue nullable
+
+targetType nullable
+
+frequencyType
+
+createdAt
+
+archived
+
+notes
+
+========================================================
+85. HABIT ENTRY
+========================================================
+
+HabitEntryEntity:
+
+id
+
+habitId
+
+localDate
+
+booleanValue nullable
+
+numericValue nullable
+
+note nullable
+
+createdAt
+
+updatedAt
+
+Use unique index:
+
+habitId + localDate
+
+unless advanced scheduling requires multiple entries/day.
+
+========================================================
+86. FOCUS SESSION
+========================================================
+
+FocusSessionEntity:
+
+id
+
+type
+
+plannedDurationMillis
+
+actualDurationMillis
+
+startedAt
+
+completedAt
+
+status
+
+========================================================
+87. SOUND MIX
+========================================================
+
+SoundMixEntity:
+
+id
+
+name
+
+createdAt
+
+updatedAt
+
+SoundMixTrackEntity:
+
+id
+
+mixId
+
+soundId
+
+volume
+
+========================================================
+88. DATASTORE SETTINGS
+========================================================
+
+Store preferences such as:
+
+Pomodoro work duration
+
+short break duration
+
+long break duration
+
+long break interval
+
+selected focus sound
+
+sound levels
+
+theme configuration
+
+habit celebration enabled
+
+default snooze
+
+start-of-week
+
+audio settings
+
+last opened tab
+
+========================================================
+89. NO ACCOUNT
+========================================================
+
+Do not create:
+
+login
+
+signup
+
+email authentication
+
+Google login
+
+cloud profile.
+
+Optional local display name/avatar only.
+
+========================================================
+90. PERMISSIONS
+========================================================
+
+Handle only required permissions.
+
+POST_NOTIFICATIONS
+
+SCHEDULE_EXACT_ALARM where required
+
+USE_FULL_SCREEN_INTENT where valid
+
+FOREGROUND_SERVICE
+
+FOREGROUND_SERVICE_MEDIA_PLAYBACK
+
+RECEIVE_BOOT_COMPLETED
+
+RECORD_AUDIO only for voice task creation
+
+Do not ask for all permissions immediately at first launch.
+
+Ask contextually.
+
+========================================================
+91. NOTIFICATION CHANNELS
+========================================================
+
+Create:
+
+Task Alarms
+
+Habit Reminders
+
+Focus Timer
+
+Sound Playback
+
+General
+
+Use proper importance levels.
+
+========================================================
+92. HABIT REMINDERS
+========================================================
+
+Habit reminders must actually work.
+
+Schedule based on:
+
+habit time
+
+selected days
+
+frequency settings where applicable.
+
+Notification example:
+
+Leetcode
+
+Did you solve a Leetcode problem today?
+
+Actions where practical:
+
+Done
+
+Skip
+
+Open
+
+========================================================
+93. REBOOT HANDLING
+========================================================
+
+On BOOT_COMPLETED:
+
+restore:
+
+future task alarms
+
+habit reminders
+
+Do NOT restore already expired one-time alarms.
+
+========================================================
+94. DATE / TIME CHANGES
+========================================================
+
+Handle timezone/date changes sensibly.
+
+Habits use LocalDate.
+
+Alarms use exact timestamps / reconstructed local schedule.
+
+Avoid duplicating notifications.
+
+========================================================
+95. UI STATE
+========================================================
+
+Each screen gets ViewModel.
+
+Expose immutable state using StateFlow.
+
+Examples:
+
+TodoUiState
+
+HabitUiState
+
+FocusUiState
+
+SoundsUiState.
+
+No database calls directly inside Composable.
+
+========================================================
+96. DESIGN SYSTEM
+========================================================
+
+Create shared reusable UI:
+
+AppScaffold
+
+AppBottomNav
+
+TopBar
+
+AppCard
+
+PrimaryButton
+
+IconCircleButton
+
+ToggleRow
+
+DateChip
+
+WeekdayChip
+
+ModalSurface
+
+ColorPicker
+
+VolumeSlider
+
+EmptyState
+
+ConfirmationDialog
+
+ChartContainer
+
+========================================================
+97. BUT KEEP MODULE PERSONALITIES DISTINCT
+========================================================
+
+Shared design system must NOT make all four modules identical.
+
+TODO:
+compact.
+
+HABITS:
+data-heavy.
+
+FOCUS:
+minimal.
+
+SLEEP:
+immersive.
+
+========================================================
+98. CHARTS
+========================================================
+
+Use Compose-compatible chart library or custom Canvas.
+
+Charts required:
+
+habit score line chart
+
+habit history bar chart
+
+habit frequency bubbles
+
+habit calendar heatmap
+
+measurable target bars.
+
+All values must come from local data.
+
+========================================================
+99. EMPTY STATES
+========================================================
+
+Todo:
+No tasks yet.
+
+Habits:
+Create your first habit.
+
+Focus history:
+No focus sessions yet.
+
+Saved sounds:
+No mixes saved.
+
+Provide clear primary action.
+
+========================================================
+100. ERROR VALIDATION
+========================================================
+
+Prevent:
+
+empty task title
+
+empty habit name
+
+negative target where invalid
+
+invalid reminder configuration
+
+invalid alarm date
+
+schedule in past without warning
+
+duplicate malformed records.
+
+========================================================
+101. ORIGINAL ASSETS
+========================================================
+
+Reference video artwork is for inspiration only.
+
+Do not copy copyrighted illustrations.
+
+Use:
+
+Material Symbols
+
+original vector graphics
+
+simple custom icons
+
+local generated placeholders.
+
+========================================================
+102. OFFLINE BACKUP
+========================================================
+
+Optional but recommended:
+
+local export/import JSON.
+
+Export:
+
+tasks
+
+lists
+
+habits
+
+habit entries
+
+focus history
+
+sound mixes
+
+settings where appropriate.
+
+No cloud involved.
+
+========================================================
+103. IMPLEMENTATION PHASES
+========================================================
+
+Work in this exact order.
+
+PHASE 0 — ANALYSIS
+
+Watch all 4 videos completely.
+
+Create:
+
+docs/VIDEO_FEATURE_AUDIT.md
+
+For every video list:
+
+screen
+
+action
+
+result
+
+UI state
+
+feature requirement.
+
+Do not code before completing the audit.
+
+--------------------------------------------------------
+
+PHASE 1 — FOUNDATION
+
+Create Android project if not existing.
+
+Configure:
+
+Compose
+
+Hilt
+
+Room
+
+DataStore
+
+Navigation
+
+Media3
+
+WorkManager
+
+test framework.
+
+Create design system.
+
+Create Home screen.
+
+Create bottom navigation.
+
+Build and test.
+
+--------------------------------------------------------
+
+PHASE 2 — TODO BASIC
+
+Implement:
+
+lists
+
+task CRUD
+
+drawer
+
+quick add
+
+voice input
+
+search
+
+No Time / Today / Tomorrow / Upcoming
+
+completion.
+
+Build.
+
+Test.
+
+--------------------------------------------------------
+
+PHASE 3 — TODO ALARMS
+
+Implement:
+
+date picker
+
+time picker
+
+advance alarm
+
+snooze
+
+repeat
+
+tones
+
+notifications
+
+fullscreen fallback
+
+AlarmManager
+
+boot recovery.
+
+Test real alarm behavior.
+
+--------------------------------------------------------
+
+PHASE 4 — HABIT CREATION
+
+Implement:
+
+habit type selection
+
+Yes/No
+
+Measurable
+
+color
+
+question
+
+unit
+
+target
+
+target type
+
+frequency
+
+reminder
+
+days
+
+notes.
+
+--------------------------------------------------------
+
+PHASE 5 — HABIT LOGGING
+
+Implement:
+
+date grid
+
+✓
+
+×
+
+clear
+
+numeric entry
+
+entry note
+
+past editing
+
+confetti.
+
+--------------------------------------------------------
+
+PHASE 6 — HABIT ANALYTICS
+
+Implement:
+
+overview
+
+score
+
+month/year comparison
+
+total
+
+history
+
+calendar
+
+best streaks
+
+frequency
+
+measurable target summary.
+
+--------------------------------------------------------
+
+PHASE 7 — FOCUS
+
+Implement:
+
+timer
+
+work/break cycle
+
+pause
+
+resume
+
+settings
+
+session number
+
+notification
+
+history.
+
+--------------------------------------------------------
+
+PHASE 8 — FOCUS MUSIC
+
+Implement:
+
+paged music modal
+
+preview
+
+selection
+
+free/premium local states
+
+music volume
+
+timer effect volume
+
+Apply.
+
+--------------------------------------------------------
+
+PHASE 9 — SLEEP AUDIO
+
+Implement:
+
+categories
+
+sound selection
+
+AudioEngine
+
+multi-track playback
+
+individual volumes
+
+master pause/resume
+
+foreground service.
+
+--------------------------------------------------------
+
+PHASE 10 — SLEEP ADVANCED
+
+Implement:
+
+expanded mixer
+
+sleep timer
+
+fade-out
+
+favorites
+
+saved compositions
+
+My Sounds
+
+composer
+
+journeys.
+
+--------------------------------------------------------
+
+PHASE 11 — POLISH
+
+Use reference videos again.
+
+Compare feature-by-feature.
+
+Fix missing functionality.
+
+Improve animations.
+
+Improve exact spacing according to final Stitch designs.
+
+--------------------------------------------------------
+
+PHASE 12 — QA
+
+Run all tests.
+
+Build debug APK.
+
+Resolve crashes/warnings.
+
+========================================================
+104. VIDEO FEATURE CHECKLIST
+========================================================
+
+Create docs/REFERENCE_CHECKLIST.md.
+
+Include every feature discovered from all four videos.
+
+Format:
+
+TODO VIDEO
+
+[ ] list drawer
+[ ] create list
+[ ] list counts
+[ ] task creation
+[ ] notes
+[ ] list assignment
+[ ] time picker
+[ ] calendar picker
+[ ] No Time
+[ ] task alarm
+[ ] advance alarm
+[ ] fullscreen alarm
+[ ] snooze
+[ ] tone
+[ ] repeat weekdays
+[ ] save
+[ ] quick add
+[ ] voice
+[ ] Today
+[ ] Tomorrow
+[ ] No Time
+...
+
+HABIT VIDEO
+
+[ ] Yes/No
+[ ] Measurable
+[ ] color picker
+[ ] question
+[ ] frequency
+[ ] advanced frequency
+[ ] reminder
+[ ] reminder weekdays
+[ ] unit
+[ ] target
+[ ] target type
+[ ] logging
+[ ] confetti
+[ ] past history
+[ ] Overview
+[ ] Score
+[ ] History
+[ ] Calendar
+[ ] Edit
+[ ] Best streaks
+[ ] Frequency
+...
+
+FOCUS VIDEO
+
+[ ] timer
+[ ] running state
+[ ] pause
+[ ] work/break
+[ ] session number
+[ ] settings
+[ ] cup visual
+[ ] music modal
+[ ] multiple music pages
+[ ] previews
+[ ] premium/free states
+[ ] volume
+[ ] Apply
+[ ] customization
+...
+
+SLEEP VIDEO
+
+[ ] categories
+[ ] horizontal category scroll
+[ ] sound activation
+[ ] multiple simultaneous tracks
+[ ] persistent sounds across categories
+[ ] collapsed player
+[ ] expanded mixer
+[ ] independent sliders
+[ ] remove sound
+[ ] master pause
+[ ] timer
+[ ] favorite
+[ ] premium locks
+[ ] Sounds
+[ ] Journeys
+[ ] Favorites
+[ ] Alarm
+[ ] Settings
+...
+
+Do not mark checked until implemented.
+
+========================================================
+105. TESTING
+========================================================
+
+Create unit tests for:
+
+Pomodoro remaining time.
+
+Pomodoro session progression.
+
+Task next repeating date.
+
+Task alarm calculations.
+
+Advance alarm calculation.
+
+Habit target evaluation.
+
+Habit score.
+
+Habit streak.
+
+Habit frequency schedule.
+
+Measurable aggregation.
+
+Sleep timer expiration.
+
+Sound mix persistence.
+
+========================================================
+106. UI TESTS
+========================================================
+
+Test:
+
+Create normal task.
+
+Create scheduled task.
+
+Select time.
+
+Select date.
+
+Configure alarm.
+
+Create Yes/No habit.
+
+Create Measurable habit.
+
+Log success.
+
+Log numeric value.
+
+Open habit detail.
+
+Start focus.
+
+Pause focus.
+
+Open focus music.
+
+Select sound.
+
+Activate multiple sleep sounds.
+
+Adjust individual volume.
+
+Remove sound.
+
+Save sound mix.
+
+========================================================
+107. APP-DEATH EXPECTATION
+========================================================
+
+Be explicit in architecture:
+
+POMODORO:
+
+If app UI process disappears while timer is active:
+
+calculate remaining time from target timestamp when restored.
+
+Use system notification/service as appropriate.
+
+TASK ALARM:
+
+must remain system-scheduled through AlarmManager.
+
+Habit reminder:
+
+must remain locally scheduled.
+
+SLEEP SOUND:
+
+background playback requires foreground media service.
+
+If the user force-stops the application from Android Settings:
+
+Android may cancel/block scheduled behavior until app is manually opened again.
+
+Document this Android OS limitation honestly.
+
+========================================================
+108. BATTERY OPTIMIZATION
+========================================================
+
+Do not aggressively request battery optimization exemption by default.
+
+If device-specific restrictions cause unreliable alarms:
+
+show an informational troubleshooting page.
+
+Do not use manipulative permission prompts.
+
+========================================================
+109. PREMIUM STATES
+========================================================
+
+Videos show premium items.
+
+For this project:
+
+NO backend subscription system.
+
+NO payment required.
+
+Create local:
+
+enum class AccessTier {
+    FREE,
+    PREMIUM
+}
+
+Debug settings can switch tier.
+
+Premium lock UI works visually.
+
+Architecture remains ready for billing later.
+
+========================================================
+110. SOUND FILE PLACEHOLDERS
+========================================================
+
+If provided audio assets are incomplete:
+
+do not block development.
+
+Create:
+
+SoundCatalog.kt
+
+Each sound:
+
+id
+
+displayName
+
+category
+
+resourceId
+
+isPremium
+
+icon.
+
+If a resource is unavailable:
+
+use clearly documented placeholder asset.
+
+Do not crash.
+
+========================================================
+111. PERFORMANCE
+========================================================
+
+Avoid unnecessary recomposition.
+
+Use LazyColumn / LazyVerticalGrid.
+
+Cache chart calculations.
+
+Do not decode large media repeatedly.
+
+Release audio resources properly.
+
+========================================================
+112. ACCESSIBILITY
+========================================================
+
+Every icon needs contentDescription where applicable.
+
+Minimum touch target:
+48dp.
+
+Support larger text.
+
+Do not encode status only through color.
+
+Use:
+
+✓
+×
+labels/icons.
+
+========================================================
+113. FINAL UI QUALITY
+========================================================
+
+The app must NOT look like four crude demos.
+
+It should look production-ready.
+
+Home unifies the app.
+
+Inside each section:
+
+TODO looks like a focused task manager.
+
+HABITS looks like an advanced quantified habit tracker.
+
+FOCUS looks like a minimal Pomodoro experience.
+
+SLEEP looks like an immersive purple nighttime audio environment.
+
+========================================================
+114. NO FAKE FEATURES
+========================================================
+
+Do NOT create buttons that do nothing.
+
+Every major visible button must be functional.
+
+Do not show:
+
+fake charts
+
+fake timers
+
+fake alarms
+
+fake volume sliders
+
+fake calendar entries.
+
+Sample data is allowed only in debug/sample mode.
+
+========================================================
+115. CODING RULES
+========================================================
+
+Use clean Kotlin.
+
+Avoid giant files.
+
+Keep Composables reasonably small.
+
+Use preview functions where useful.
+
+Use string resources.
+
+Use dimension/style tokens.
+
+Use sealed classes/enums for states.
+
+Use type-safe data models.
+
+Use repository interfaces.
+
+Write comments only where logic is not obvious.
+
+========================================================
+116. BUILD VALIDATION
+========================================================
+
+After every implementation phase:
+
+run:
+
+./gradlew assembleDebug
+
+Then:
+
+./gradlew test
+
+Fix errors before proceeding.
+
+Do not leave project broken while moving to another module.
+
+========================================================
+117. README
+========================================================
+
+Create complete README.md.
+
+Include:
+
+What the app does
+
+Architecture
+
+No-backend/local-only explanation
+
+How to open project
+
+Required Android Studio
+
+Required JDK
+
+How to build
+
+How to install
+
+Notification permission behavior
+
+Exact alarm behavior
+
+Fullscreen alarm limitations
+
+Background playback
+
+How to add sound assets
+
+Room database information
+
+How to add migrations
+
+How backup works
+
+Known Android limitations.
+
+========================================================
+118. DOCUMENTATION
+========================================================
+
+Create:
+
+docs/VIDEO_FEATURE_AUDIT.md
+
+docs/PRODUCT_SPEC.md
+
+docs/ARCHITECTURE.md
+
+docs/DATABASE_SCHEMA.md
+
+docs/ALARM_ARCHITECTURE.md
+
+docs/AUDIO_ARCHITECTURE.md
+
+docs/HABIT_CALCULATIONS.md
+
+docs/REFERENCE_CHECKLIST.md
+
+docs/TEST_PLAN.md
+
+========================================================
+119. FINAL ACCEPTANCE — TODO
+========================================================
+
+Do not call Todo complete until:
+
+✓ lists work
+✓ drawer works
+✓ counts work
+✓ task creation works
+✓ notes work
+✓ quick add works
+✓ voice input works
+✓ list assignment works
+✓ date works
+✓ time works
+✓ No Time works
+✓ advance alarm works
+✓ fullscreen preference works
+✓ snooze works
+✓ tone works
+✓ weekdays repeat works
+✓ alarms really fire
+✓ notifications work
+✓ reboot restoration works
+✓ complete/uncomplete works
+✓ search works
+
+========================================================
+120. FINAL ACCEPTANCE — HABITS
+========================================================
+
+Do not call Habits complete until:
+
+✓ Yes/No habits
+✓ measurable habits
+✓ color picker
+✓ question
+✓ unit
+✓ target
+✓ At least
+✓ At most
+✓ Exactly
+✓ frequency
+✓ advanced frequency
+✓ reminder
+✓ reminder days
+✓ notes
+✓ daily grid
+✓ success/failure
+✓ numeric entries
+✓ optional entry notes
+✓ confetti
+✓ historical editing
+✓ overview
+✓ score
+✓ month
+✓ year
+✓ total
+✓ line chart
+✓ history bars
+✓ multi-month calendar
+✓ current streak
+✓ best streak
+✓ frequency chart
+✓ measurable target summaries
+
+========================================================
+121. FINAL ACCEPTANCE — FOCUS
+========================================================
+
+Do not call Focus complete until:
+
+✓ 25-minute default
+✓ work
+✓ short break
+✓ long break
+✓ session count
+✓ start
+✓ pause
+✓ resume
+✓ settings
+✓ accurate background timer
+✓ session completion
+✓ notifications
+✓ music selector
+✓ multiple music pages
+✓ preview
+✓ free/premium state
+✓ selected state
+✓ music volume
+✓ effect volume
+✓ Apply
+✓ selected sound plays
+✓ customization control
+✓ focus history
+
+========================================================
+122. FINAL ACCEPTANCE — SLEEP
+========================================================
+
+Do not call Sounds complete until:
+
+✓ sound categories
+✓ horizontal category navigation
+✓ rain sounds
+✓ forest sounds
+✓ meditation/noise
+✓ premium visual states
+✓ individual sound activation
+✓ simultaneous playback
+✓ switching category does not stop sounds
+✓ independent volume
+✓ remove individual sound
+✓ master pause
+✓ master resume
+✓ collapsed player
+✓ expanded mixer
+✓ background playback
+✓ foreground notification
+✓ timer
+✓ fade-out
+✓ favorite
+✓ saved mixes
+✓ edit mix
+✓ delete mix
+✓ My Sounds
+✓ composition editor
+✓ journeys
+
+========================================================
+123. FINAL ACCEPTANCE — GLOBAL
+========================================================
+
+✓ app starts without crash
+
+✓ works without internet
+
+✓ no backend
+
+✓ all important data persists
+
+✓ dark mode only
+
+✓ responsive Android phone UI
+
+✓ Home exposes all four modules
+
+✓ navigation works
+
+✓ no major fake controls
+
+✓ reference features accounted for
+
+✓ release/debug build compiles
+
+========================================================
+124. IMPORTANT FINAL INSTRUCTION
+========================================================
+
+Do not reply with only:
+
+"Here is how I would build it."
+
+Actually modify/create the repository and implement it.
+
+Start by:
+
+1. Inspecting existing repository.
+2. Watching all four supplied videos.
+3. Reading supplied screenshots/design references.
+4. Creating VIDEO_FEATURE_AUDIT.md.
+5. Creating PRODUCT_SPEC.md.
+6. Creating ARCHITECTURE.md.
+7. Creating REFERENCE_CHECKLIST.md.
+8. Setting up project architecture.
+9. Building Phase 1.
+10. Compiling.
+11. Continuing module-by-module until complete.
+
+Do not skip video analysis.
+
+Do not reduce features because the application has no backend.
+
+"No backend" means:
+all functionality is local/offline.
+
+It does NOT mean:
+fake alarms,
+fake history,
+fake audio,
+or non-persistent data.
+
+Use Android native system capabilities so the application behaves like the four demonstrated reference apps.

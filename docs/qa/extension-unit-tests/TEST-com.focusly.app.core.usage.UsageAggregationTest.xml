@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.core.usage.UsageAggregationTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-10-09T08:07:28.414Z" hostname="Parthas-MacBook-Air.local" time="0.009">
+  <properties/>
+  <testcase name="screenOffClosesOpenActivityAndScreenInterval" classname="com.focusly.app.core.usage.UsageAggregationTest" time="0.007"/>
+  <testcase name="repeatedResumeAndPackageOnlyPauseDoNotLeavePhantomUsage" classname="com.focusly.app.core.usage.UsageAggregationTest" time="0.0"/>
+  <testcase name="clipsActivityAcrossDayBoundary" classname="com.focusly.app.core.usage.UsageAggregationTest" time="0.0"/>
+  <testcase name="reportAggregatesAllDaysAndAppsForWeekOrMonth" classname="com.focusly.app.core.usage.UsageAggregationTest" time="0.001"/>
+  <testcase name="overlappingWindowsDoNotInflateScreenTime" classname="com.focusly.app.core.usage.UsageAggregationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

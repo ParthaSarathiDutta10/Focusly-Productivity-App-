@@ -1,0 +1,29 @@
+Performing Streamed Install
+Success
+Performing Streamed Install
+Success
+
+com.focusly.app.AppFlowsTest:.......
+com.focusly.app.SystemIntegrationTest:...
+com.focusly.app.ImportedSoundsTest:
+Error in groupedCatalogSearchFavoriteAndRealPlayback(com.focusly.app.ImportedSoundsTest):
+java.lang.AssertionError: Failed to perform checkIsDisplayed check: Expected at most 1 node but found 2 nodes that satisfy (Text + InputText + EditableText contains 'Deep Meditation' (ignoreCase: false))
+	at androidx.compose.ui.test.AndroidAssertions_androidKt.checkIsDisplayed(AndroidAssertions.android.kt:35)
+	at androidx.compose.ui.test.AssertionsKt.isDisplayed(Assertions.kt:347)
+	at androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:33)
+	at com.focusly.app.ImportedSoundsTest.groupedCatalogSearchFavoriteAndRealPlayback(ImportedSoundsTest.kt:98)
+.
+
+Time: 146.219
+There was 1 failure:
+1) groupedCatalogSearchFavoriteAndRealPlayback(com.focusly.app.ImportedSoundsTest)
+java.lang.AssertionError: Failed to perform checkIsDisplayed check: Expected at most 1 node but found 2 nodes that satisfy (Text + InputText + EditableText contains 'Deep Meditation' (ignoreCase: false))
+	at androidx.compose.ui.test.AndroidAssertions_androidKt.checkIsDisplayed(AndroidAssertions.android.kt:35)
+	at androidx.compose.ui.test.AssertionsKt.isDisplayed(Assertions.kt:347)
+	at androidx.compose.ui.test.AssertionsKt.assertIsDisplayed(Assertions.kt:33)
+	at com.focusly.app.ImportedSoundsTest.groupedCatalogSearchFavoriteAndRealPlayback(ImportedSoundsTest.kt:98)
+
+FAILURES!!!
+Tests run: 12,  Failures: 1
+
+

@@ -1,0 +1,9 @@
+# Focusly product specification
+
+A dark-only Android 10+ application unifying tasks, habits, focus and sleep sound mixing. Kotlin + Compose, no accounts, no backend and no runtime Internet permission. Screenshot layouts set visual direction; chronological video audits record observed behavior. All initial summaries are calculated from real data. Optional sample records are explicitly user-invoked.
+
+Home: greeting/date, four distinct module cards, daily pulse, quick actions and shared bottom navigation. Tasks: list drawer and CRUD, search, date tabs, expandable quick entry, speech input, full editor, paired date/time pickers and real Android alarms. Habits: Yes/No and numeric definitions, schedules, colors, reminders, historical date logs, notes, archive, data-driven analytics. Focus: persisted timestamp timer, work/break cycle, background completion notification, settings, cup/ring appearance, sound picker, history. Sounds: independent simultaneous local tracks, stable selections across categories, master controls, sleep timer/fade, favorites, saved editable mixes, curated journeys and media foreground notification.
+
+Visual tokens: near-black #0E1118; charcoal cards #1B1E27; muted lavender text; blue/cyan tasks; purple habits; peach and rose focus; deep violet sound environment. Original vector/canvas graphics replace broken logos and copyrighted illustrations in references. Standard action buttons use Material touch targets and action icons have descriptions. Comprehensive TalkBack and 48dp minimum-target verification, especially compact date/color controls, remains a physical-device acceptance item.
+
+Acceptance requires a buildable debug APK, domain tests, instrumented interaction tests and explicitly recorded device-validation status. Reference checklist distinguishes implementation from executed validation. Android force-stop and denied system permissions are surfaced/documented limitations.

@@ -1,0 +1,48 @@
+{
+  "tests": 37,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": [
+    {
+      "name": "com.focusly.app.core.audio.SoundMathTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "timestamp": "2026-10-07T07:20:24.013Z"
+    },
+    {
+      "name": "com.focusly.app.feature.focus.FocusMathTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "timestamp": "2026-10-07T07:20:24.117Z"
+    },
+    {
+      "name": "com.focusly.app.feature.habits.HabitCalculationsTest",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "timestamp": "2026-10-07T07:20:24.130Z"
+    },
+    {
+      "name": "com.focusly.app.feature.habits.HabitReminderDatesTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "timestamp": "2026-10-07T07:20:24.251Z"
+    },
+    {
+      "name": "com.focusly.app.feature.todo.TaskDatesTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "timestamp": "2026-10-07T07:20:24.267Z"
+    }
+  ]
+}

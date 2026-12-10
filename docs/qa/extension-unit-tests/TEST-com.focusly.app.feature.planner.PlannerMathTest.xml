@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.feature.planner.PlannerMathTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-10-09T08:07:28.520Z" hostname="Parthas-MacBook-Air.local" time="0.013">
+  <properties/>
+  <testcase name="freeSlotRoundsUpAndAvoidsOverlappingAndBackToBackBlocks" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.001"/>
+  <testcase name="bedtimeAndHabitSuggestionsOnlyAppearAtAppropriateTime" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.002"/>
+  <testcase name="budgetWarningRequiresAccessAndFocusRequiresRemainingTasks" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.0"/>
+  <testcase name="projectedRecurringBillsKeepMonthEndAndLeapYearAnchors" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.005"/>
+  <testcase name="pastDatesAndFullyOccupiedEveningsHaveNoSlot" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.0"/>
+  <testcase name="weeklyProjectionIncludesEveryOccurrenceAndDeduplicatesRecordedPeriods" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.003"/>
+  <testcase name="recentFocusAndExistingFocusPlanSuppressDuplicateSuggestion" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.0"/>
+  <testcase name="intervalProjectionJumpsOldDatesAndExcludesDisabledRules" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.001"/>
+  <testcase name="rangeNavigationAndDismissalsUseTheSelectedLocalDate" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.0"/>
+  <testcase name="freeSlotRespectsCrossMidnightBlocksAndIgnoresUntimedOrCompletedItems" classname="com.focusly.app.feature.planner.PlannerMathTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.feature.notes.NoteExportTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-09T08:07:28.499Z" hostname="Parthas-MacBook-Air.local" time="0.005">
+  <properties/>
+  <testcase name="csvPreservesBanglaEscapesQuotesCommasAndMultilineFields" classname="com.focusly.app.feature.notes.NoteExportTest" time="0.002"/>
+  <testcase name="markdownIncludesFullUnmodifiedFormattingAndOrderedChecklist" classname="com.focusly.app.feature.notes.NoteExportTest" time="0.001"/>
+  <testcase name="journalExportCarriesIsoDayMoodAndBody" classname="com.focusly.app.feature.notes.NoteExportTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

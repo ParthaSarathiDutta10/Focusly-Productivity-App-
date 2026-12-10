@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.feature.habits.HabitCalculationsTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-10-07T07:20:24.130Z" hostname="Parthas-MacBook-Air.local" time="0.114">
+  <properties/>
+  <testcase name="weekdayScheduleDoesNotBreakStreakOnWeekend" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.063"/>
+  <testcase name="targetRulesRespectBoundaries" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.0"/>
+  <testcase name="flexibleWeeklyQuotaCapsScoreAndUsesElapsedOpportunity" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.004"/>
+  <testcase name="measurableAggregatesUseActualNumbersAndDateBounds" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.003"/>
+  <testcase name="scoreCountsMissingScheduledDaysAndExplicitFailure" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.001"/>
+  <testcase name="specificWeekdaysGenerateConfiguredPeriodTargets" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.027"/>
+  <testcase name="recordsForOtherHabitsCannotAffectAnalytics" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.0"/>
+  <testcase name="invalidNumericValuesAreNotSuccesses" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.0"/>
+  <testcase name="intervalScheduleUsesOriginalAnchorAndSkipsUnscheduledDays" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.0"/>
+  <testcase name="missingEntryIsNeverSuccessfulEvenForAtMostZero" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.0"/>
+  <testcase name="unresolvedTodayPreservesCurrentStreakButFailureBreaksIt" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.001"/>
+  <testcase name="targetPeriodsUseLeapYearAndCalendarMonthLength" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.007"/>
+  <testcase name="openFlexiblePeriodPreservesPriorCompletedPeriod" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.001"/>
+  <testcase name="monthlyCountProratesLeapFebruary" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.001"/>
+  <testcase name="everyNTimesWindowUsesAnchorRatherThanCalendarWeek" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.0"/>
+  <testcase name="longestStreakRetainsEarlierRunAfterFailure" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.003"/>
+  <testcase name="futureEntriesAreExcludedFromScoreAndTotal" classname="com.focusly.app.feature.habits.HabitCalculationsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

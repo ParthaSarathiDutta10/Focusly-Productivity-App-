@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.core.audio.SoundCatalogTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-10-09T08:07:28.361Z" hostname="Parthas-MacBook-Air.local" time="0.015">
+  <properties/>
+  <testcase name="journeysOnlyUseCurrentRecordingsAndValidMixLevels" classname="com.focusly.app.core.audio.SoundCatalogTest" time="0.012"/>
+  <testcase name="completionChimeKeepsTheShortOriginalAssetSeparateFromImportedBowl" classname="com.focusly.app.core.audio.SoundCatalogTest" time="0.0"/>
+  <testcase name="everyImportedSoundHasAnIndependentIdentityAndResource" classname="com.focusly.app.core.audio.SoundCatalogTest" time="0.0"/>
+  <testcase name="importedSectionsHaveTheRequestedOrderAndCounts" classname="com.focusly.app.core.audio.SoundCatalogTest" time="0.002"/>
+  <testcase name="priorSavedSelectionsResolveWithoutAddingSyntheticSoundsToThePicker" classname="com.focusly.app.core.audio.SoundCatalogTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

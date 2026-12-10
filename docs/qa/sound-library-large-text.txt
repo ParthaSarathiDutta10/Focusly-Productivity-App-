@@ -1,0 +1,13 @@
+Performing Streamed Install
+Success
+Performing Streamed Install
+Success
+
+com.focusly.app.ImportedSoundsTest:.
+com.focusly.app.AppFlowsTest:..
+
+Time: 11.996
+
+OK (3 tests)
+
+

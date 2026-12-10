@@ -1,0 +1,2 @@
+58c6dfe6a0f970919a2b3ce07fe531ded87d1e7539c3ecc06a5fc6e539104fe5  release/Focusly.apk
+f8092153358cded5d7806ca1c94a9ebe1e4ed80f4817fee2149ba8ad64bc0f15  deliverables/Focusly-debug.apk

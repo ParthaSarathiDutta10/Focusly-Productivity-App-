@@ -1,0 +1,20 @@
+{
+  "version": "1.0.2",
+  "date": "2026-10-07",
+  "unitTests": {
+    "tests": 45,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "Warning": 44,
+    "Hint": 3
+  },
+  "androidDecodedRecordings": 37,
+  "uniqueNormalScaleDeviceChecks": 13,
+  "largeTextChecks": 3,
+  "allChecksPassed": true,
+  "apkBytes": 162752185,
+  "apkSha256": "a6982f5d1818400468ce2fde04e75a46d4460750e3f242eb67768f5ec0a0e1db"
+}

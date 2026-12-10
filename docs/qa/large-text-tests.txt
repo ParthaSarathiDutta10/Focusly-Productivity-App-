@@ -1,0 +1,14 @@
+Performing Streamed Install
+Success
+Performing Streamed Install
+Success
+
+com.focusly.app.AppFlowsTest:.......
+com.focusly.app.DesignCaptureTest:.
+com.focusly.app.FullscreenTimerTest:.
+
+Time: 29.194
+
+OK (9 tests)
+
+

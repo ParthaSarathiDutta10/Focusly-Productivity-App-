@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.feature.insights.ReviewMathTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-09T08:07:28.483Z" hostname="Parthas-MacBook-Air.local" time="0.012">
+  <properties/>
+  <testcase name="goalDeltaUsesExactRecordedValuesAndKeepsUnitsSeparate" classname="com.focusly.app.feature.insights.ReviewMathTest" time="0.003"/>
+  <testcase name="mostProductiveDayIncludesTasksAndHabitsAlongsideFocus" classname="com.focusly.app.feature.insights.ReviewMathTest" time="0.005"/>
+  <testcase name="chartFillsMissingDatesAndRejectsFutureOnlyRange" classname="com.focusly.app.feature.insights.ReviewMathTest" time="0.002"/>
+  <testcase name="habitSuccessUsesScheduledDaysAndDistinguishesMissingFailureAndSuccess" classname="com.focusly.app.feature.insights.ReviewMathTest" time="0.001"/>
+  <testcase name="priorCalendarMonthHandlesLeapYearAndUnequalMonthLengths" classname="com.focusly.app.feature.insights.ReviewMathTest" time="0.0"/>
+  <testcase name="zeroGoalTargetCannotCreateNonFinitePercentages" classname="com.focusly.app.feature.insights.ReviewMathTest" time="0.0"/>
+  <testcase name="flexibleQuotaCapsSuccessfulLogsAndExcludesArchivedHabits" classname="com.focusly.app.feature.insights.ReviewMathTest" time="0.001"/>
+  <testcase name="numericZeroAtMostTargetCountsAsSuccessButMissingDoesNot" classname="com.focusly.app.feature.insights.ReviewMathTest" time="0.0"/>
+  <testcase name="scoreIsCappedAndDocumentedTiePrefersLaterDate" classname="com.focusly.app.feature.insights.ReviewMathTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

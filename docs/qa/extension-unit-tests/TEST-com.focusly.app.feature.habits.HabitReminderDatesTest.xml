@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.feature.habits.HabitReminderDatesTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-09T08:07:28.472Z" hostname="Parthas-MacBook-Air.local" time="0.006">
+  <properties/>
+  <testcase name="intervalAndReminderWeekdaysIntersect" classname="com.focusly.app.feature.habits.HabitReminderDatesTest" time="0.006"/>
+  <testcase name="weeklyQuotaStopsRemainingWeekReminders" classname="com.focusly.app.feature.habits.HabitReminderDatesTest" time="0.0"/>
+  <testcase name="completedTodaySkipsToTomorrow" classname="com.focusly.app.feature.habits.HabitReminderDatesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

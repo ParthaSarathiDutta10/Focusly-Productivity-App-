@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.feature.notes.NoteFormattingTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-10-09T08:07:28.506Z" hostname="Parthas-MacBook-Air.local" time="0.012">
+  <properties/>
+  <testcase name="reversedSelectionAndEntireWrapperToggle" classname="com.focusly.app.feature.notes.NoteFormattingTest" time="0.004"/>
+  <testcase name="linkSelectsDestinationForEditing" classname="com.focusly.app.feature.notes.NoteFormattingTest" time="0.001"/>
+  <testcase name="boldRoundTripPreservesBanglaAndSelection" classname="com.focusly.app.feature.notes.NoteFormattingTest" time="0.0"/>
+  <testcase name="checklistConversionAndTogglePreserveText" classname="com.focusly.app.feature.notes.NoteFormattingTest" time="0.0"/>
+  <testcase name="previewRemovesSupportedFormattingAndCountsUnicodeWords" classname="com.focusly.app.feature.notes.NoteFormattingTest" time="0.005"/>
+  <testcase name="numberedListUsesSelectedLinesAndIgnoresTrailingNewline" classname="com.focusly.app.feature.notes.NoteFormattingTest" time="0.001"/>
+  <testcase name="emptySelectionAddsEditablePlaceholder" classname="com.focusly.app.feature.notes.NoteFormattingTest" time="0.0"/>
+  <testcase name="headingReplacesLevelWithoutDuplicatingPrefixes" classname="com.focusly.app.feature.notes.NoteFormattingTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.feature.focus.FocusMathTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-07T14:33:04.156Z" hostname="Parthas-MacBook-Air.local" time="0.003">
+  <properties/>
+  <testcase name="invalidDurationsAreClamped" classname="com.focusly.app.feature.focus.FocusMathTest" time="0.001"/>
+  <testcase name="secondRoundIncrementsAfterBreak" classname="com.focusly.app.feature.focus.FocusMathTest" time="0.001"/>
+  <testcase name="backgroundTimeUsesDeadline" classname="com.focusly.app.feature.focus.FocusMathTest" time="0.0"/>
+  <testcase name="interruptedSessionCanSkipWithoutClaimingCompletion" classname="com.focusly.app.feature.focus.FocusMathTest" time="0.0"/>
+  <testcase name="pauseAndResumeDoNotCountPausedTime" classname="com.focusly.app.feature.focus.FocusMathTest" time="0.0"/>
+  <testcase name="fourthWorkLeadsToLongBreak" classname="com.focusly.app.feature.focus.FocusMathTest" time="0.0"/>
+  <testcase name="timeLabelRoundsUpAtPartialSecond" classname="com.focusly.app.feature.focus.FocusMathTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

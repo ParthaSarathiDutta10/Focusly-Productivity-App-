@@ -1,0 +1,19 @@
+Performing Streamed Install
+Success
+Performing Streamed Install
+Success
+
+com.focusly.app.AppFlowsTest:.......
+com.focusly.app.SystemIntegrationTest:...
+com.focusly.app.RoomPersistenceTest:.
+com.focusly.app.FocusReliabilityTest:..
+com.focusly.app.DesignCaptureTest:.
+com.focusly.app.FullscreenTimerTest:.
+com.focusly.app.AlarmReliabilityTest:...
+com.focusly.app.SchedulePickerLayoutTest:..
+
+Time: 116.108
+
+OK (20 tests)
+
+

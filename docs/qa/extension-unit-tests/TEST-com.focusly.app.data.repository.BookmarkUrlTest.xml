@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.data.repository.BookmarkUrlTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-09T08:07:28.424Z" hostname="Parthas-MacBook-Air.local" time="0.002">
+  <properties/>
+  <testcase name="unsafeAndInvalidSchemesFail" classname="com.focusly.app.data.repository.BookmarkUrlTest" time="0.001"/>
+  <testcase name="standardHttpRemainsSupported" classname="com.focusly.app.data.repository.BookmarkUrlTest" time="0.0"/>
+  <testcase name="hostGetsHttpsAndPathIsPreserved" classname="com.focusly.app.data.repository.BookmarkUrlTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

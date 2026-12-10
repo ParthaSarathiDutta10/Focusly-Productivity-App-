@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.focusly.app.feature.insights.InsightMathTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-10-09T08:07:28.479Z" hostname="Parthas-MacBook-Air.local" time="0.002">
+  <properties/>
+  <testcase name="duplicatesAndFutureDaysDoNotInflateStreak" classname="com.focusly.app.feature.insights.InsightMathTest" time="0.001"/>
+  <testcase name="currentMayEndYesterdayAndLongestSurvivesGap" classname="com.focusly.app.feature.insights.InsightMathTest" time="0.0"/>
+  <testcase name="interruptedOnlyDaysDoNotExtendStreak" classname="com.focusly.app.feature.insights.InsightMathTest" time="0.0"/>
+  <testcase name="oldSuccessfulDaysDoNotMakeCurrentStreak" classname="com.focusly.app.feature.insights.InsightMathTest" time="0.001"/>
+  <testcase name="noPercentageIsInventedForZeroBaseline" classname="com.focusly.app.feature.insights.InsightMathTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

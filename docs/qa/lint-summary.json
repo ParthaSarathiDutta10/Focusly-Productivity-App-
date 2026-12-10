@@ -1,0 +1,16 @@
+{
+  "Error": 0,
+  "Warning": 36,
+  "Hint": 3,
+  "issues_by_id": {
+    "AndroidGradlePluginVersion": 1,
+    "AutoboxingStateCreation": 3,
+    "ConfigurationScreenWidthHeight": 1,
+    "DataExtractionRules": 1,
+    "GradleDependency": 17,
+    "MonochromeLauncherIcon": 1,
+    "NewerVersionAvailable": 4,
+    "ObsoleteSdkInt": 2,
+    "UseKtx": 9
+  }
+}

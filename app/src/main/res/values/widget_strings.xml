@@ -1,0 +1,7 @@
+<resources>
+    <string name="widget_tasks_description">Today Tasks</string>
+    <string name="widget_habits_description">Habit Tracker</string>
+    <string name="widget_pomodoro_description">Pomodoro Timer</string>
+    <string name="widget_quick_add_description">Quick Add Task, Expense, Note or Habit</string>
+    <string name="widget_sleep_description">Play Sleep Mix</string>
+</resources>

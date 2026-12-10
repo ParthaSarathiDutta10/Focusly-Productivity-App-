@@ -1,0 +1,17 @@
+{
+  "platform": "Android emulator",
+  "android_version": "16",
+  "api_level": "36",
+  "abi": "arm64-v8a",
+  "screen": "Physical size: 1080x2400\nOverride size: 720x1600",
+  "density": "Physical density: 420\nOverride density: 280",
+  "final_font_scale": "1.0",
+  "large_text_font_scale": 1.5,
+  "timezone": "Asia/Dhaka",
+  "audio_output": "Emulator started with -no-audio; active player/audio-manager state was exercised, audible output was not assessed.",
+  "physical_device_connected": false,
+  "app_version": "1.0.1",
+  "app_version_code": 2,
+  "device_tests": 20,
+  "large_text_tests": 9
+}

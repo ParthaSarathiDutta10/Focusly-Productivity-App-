@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Focusly</string>
+    <string name="home">Home</string>
+    <string name="tasks">Tasks</string>
+    <string name="habits">Habits</string>
+    <string name="focus">Focus</string>
+    <string name="sounds">Sounds</string>
+    <string name="finance">Finance</string>
+</resources>
